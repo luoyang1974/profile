@@ -108,7 +108,7 @@ proxy-providers:
 
   本地配置:
     type: file
-    path: "C:/ClashShared/profiles/local.yaml"
+    path: ./local_provider/local.yaml
     override:
       additional-prefix: '本地配置 | '
       
