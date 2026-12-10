@@ -3,16 +3,18 @@
 use: &use
   # 如果不希望自动切换请将 `type: url-test` 更换为 `type: select`
   type: select
-  include-all: true
+#  include-all: true
   exclude-type: direct
   empty-fallback: REJECT
-#  use:
-#    - 花云
-#    - 花云-Trojan
-#    - mesl
-#    - linkcube
-#    - 良心云
-#    - 拼车家宽sixtynet
+  use:
+    - 花云
+    - mesl
+    - 花云-Trojan
+    - BigME
+    - 拼车家宽sixtynet
+    - 本地配置
+    #- 良心云
+    #- linkcube
     #- RESIP
     #- TAG
     #- boostnet
@@ -24,7 +26,6 @@ use: &use
     #- vvcloud
     #- 蓝通
     #- speedcat
-    # - 本地配置
 
 # 机场订阅信息节点过滤
 ProviderExclude: &ProviderExclude '(?i)剩[余餘]流量|可用流量|已用流量|已使用流量|[总總]流量|流量剩[余餘]|流量重[置設]|下次重[置設]|重[置設][时時][间間]|套餐到期|套餐[过過]期|套餐有效期|到期[时時][间間]|到期日期|[过過]期[时時][间間]|有效期限|有效期至|客服邮箱|支持AI|(?:^|[^A-Za-z])(?:Traffic|Expire(?:s|d|[ _-]*Date)?|Expiration|Expiry|Remaining[ _-]*Data|Used[ _-]*Data|Total[ _-]*Data|Next[ _-]*Reset|Reset[ _-]*(?:Date|Time))(?![A-Za-z])'
@@ -324,7 +325,7 @@ proxies:
 
 
 proxy-groups:
-  - {name: 🔗 链式前置, <<: *use, filter: '(?i)🇺🇸|美国|美國|美西|美东|美東|洛杉矶|洛杉磯|旧金山|舊金山|纽约|紐約|西雅图|西雅圖|(?:^|[^A-Za-z])(?:US|USA|LAX|SFO|JFK|United[ _-]*States|Los[ _-]*Angeles|San[ _-]*Francisco|New[ _-]*York|Seattle)(?![A-Za-z])', exclude-filter: '(?i)^良心云\s*\||落地|链式|鏈式|家宽|家寬|住宅|家用|家庭宽带|家庭寬帶|家庭宽频|家庭寬頻|原生|本土|(?:^|[^A-Za-z])(?:ISP|Native|Resi(?:dential)?|Home|sixtynet)(?![A-Za-z])', default-selected: '花云 | 🇺🇸 美国标准 IEPL 专线 1'}
+  - {name: 🔗 链式前置, <<: *use, filter: '(?i)🇺🇸|美国|美國|美西|美东|美東|洛杉矶|洛杉磯|旧金山|舊金山|纽约|紐約|西雅图|西雅圖|(?:^|[^A-Za-z])(?:US|USA|LAX|SFO|JFK|United[ _-]*States|Los[ _-]*Angeles|San[ _-]*Francisco|New[ _-]*York|Seattle)(?![A-Za-z])', exclude-filter: '(?i)落地|链式|鏈式|家宽|家寬|住宅|家用|家庭宽带|家庭寬帶|家庭宽频|家庭寬頻|原生|本土|(?:^|[^A-Za-z])(?:ISP|Native|Resi(?:dential)?|Home|sixtynet)(?![A-Za-z])', default-selected: '花云 | 🇺🇸 美国标准 IEPL 专线 1'}
   - {name: ⚓ 链式落地, type: select, use: [本地配置], filter: 'sixtynet-美国家宽|Dedirock美国洛杉矶落地'}
 
   - {name: 🚀 节点选择, <<: *Select}
