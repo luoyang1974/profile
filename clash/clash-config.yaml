@@ -43,9 +43,9 @@ proxy-providers:
       additional-prefix: '花云 | '
       # 在 provider 导入阶段直接重写花云官方入口域名
       override-expr:
-        - '.server |= sub("^11612bj3-b76c[.]aws-agent[.]biz$"; "76996bj6-09x5.apt-agent.com")'
-        - '.server |= sub("^b76c5sh0-fde6[.]aws-agent[.]biz$"; "18233sh6-02d1.apt-agent.com")'
-        - '.server |= sub("^fde63gz6-1y61[.]aws-agent[.]biz$"; "89571gz6-06k1.apt-agent.com")'
+        - '.server |= sub("^91612bj3-b76c[.]aws-agent[.]biz$"; "76996bj6-09x5.apt-agent.com")'
+        - '.server |= sub("^b96c5sh0-fde6[.]aws-agent[.]biz$"; "18233sh6-02d1.apt-agent.com")'
+        - '.server |= sub("^fde93gz6-1y61[.]aws-agent[.]biz$"; "89571gz6-06k1.apt-agent.com")'
 
   花云-Trojan:
     type: http
@@ -57,9 +57,9 @@ proxy-providers:
     override:
       additional-prefix: '花云-Trojan | '
       override-expr:
-        - '.server |= sub("^11612bj3-b76c[.]aws-agent[.]biz$"; "76996bj6-09x5.apt-agent.com")'
-        - '.server |= sub("^b76c5sh0-fde6[.]aws-agent[.]biz$"; "18233sh6-02d1.apt-agent.com")'
-        - '.server |= sub("^fde63gz6-1y61[.]aws-agent[.]biz$"; "89571gz6-06k1.apt-agent.com")'
+        - '.server |= sub("^91612bj3-b76c[.]aws-agent[.]biz$"; "76996bj6-09x5.apt-agent.com")'
+        - '.server |= sub("^b96c5sh0-fde6[.]aws-agent[.]biz$"; "18233sh6-02d1.apt-agent.com")'
+        - '.server |= sub("^fde93gz6-1y61[.]aws-agent[.]biz$"; "89571gz6-06k1.apt-agent.com")'
 
   mesl:
     type: http
@@ -195,8 +195,8 @@ dns:
 
     proxy-server-nameserver-policy:
       "+.911-gt2-rs.com,+.911-gt3-rs.com,+.911-gt4-rs.com,+.dirvt.com":
-        - https://zone.rlose.com:39933/api-query
-        - https://radar.rlose.com/api-query
+        - https://zone.rlose.com:39933/api-query/enqf4vt5hwk6gd
+        - https://radar.rlose.com/api-query/enqf4vt5hwk6gd
 
     direct-nameserver:            # 直连域名专用 DNS
       - https://dns.alidns.com/dns-query
@@ -291,9 +291,9 @@ dns:
 # 保留域名到域名的映射，不写死 IP，以便机场进行入口调度和故障切换。
 hosts:
   # 花云
-  11612bj3-b76c.aws-agent.biz: 76996bj6-09x5.apt-agent.com
-  b76c5sh0-fde6.aws-agent.biz: 18233sh6-02d1.apt-agent.com
-  fde63gz6-1y61.aws-agent.biz: 89571gz6-06k1.apt-agent.com
+  91612bj3-b76c.aws-agent.biz: 76996bj6-09x5.apt-agent.com
+  b96c5sh0-fde6.aws-agent.biz: 18233sh6-02d1.apt-agent.com
+  fde93gz6-1y61.aws-agent.biz: 89571gz6-06k1.apt-agent.com
 
   # mesl
   fz9ra.911-gt3-rs.com: enqf4vt5hwk6gd.tmg2p.dirvt.com
