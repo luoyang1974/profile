@@ -177,11 +177,9 @@ dns:
 
       # 花云入口域名
       - "+.apt-agent.com"
-      - "+.aws-agent.biz"
 
       # LinkCube 入口域名
       - "+.linkcube-cloud.dev"
-      - "+.linkcubecloud.dev"
 
     default-nameserver:
       - 223.5.5.5
@@ -193,7 +191,16 @@ dns:
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
 
+    # 各机场节点入口域名专用 DNS
     proxy-server-nameserver-policy:
+      # 花云（SS / Trojan）
+      "+.apt-agent.com,+.aws-agent.biz":
+        - tls://119.29.29.29
+        - tls://223.5.5.5
+        - https://dns.pub/dns-query
+        - https://dns.alidns.com/dns-query
+
+      # MESL
       "+.911-gt2-rs.com,+.911-gt3-rs.com,+.911-gt4-rs.com,+.dirvt.com":
         - https://zone.rlose.com:39933/api-query/enqf4vt5hwk6gd
         - https://radar.rlose.com/api-query/enqf4vt5hwk6gd
@@ -212,8 +219,15 @@ dns:
 #      - https://cloudflare-dns.com/dns-query#🇺🇸 美国家宽
     
     nameserver-policy:            # 按域名策略分流 DNS（核心）
-      # 花云、LinkCube 入口域名
-      "+.apt-agent.com,+.aws-agent.biz,+.linkcube-cloud.dev,+.linkcubecloud.dev":
+      # 花云入口域名
+      "+.apt-agent.com,+.aws-agent.biz":
+        - tls://119.29.29.29
+        - tls://223.5.5.5
+        - https://dns.pub/dns-query
+        - https://dns.alidns.com/dns-query
+
+      # LinkCube 入口域名
+      "+.linkcube-cloud.dev,+.linkcubecloud.dev":
         - https://dns.alidns.com/dns-query
         - https://doh.pub/dns-query
 
