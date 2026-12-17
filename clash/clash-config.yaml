@@ -37,7 +37,7 @@ proxy-providers:
     interval: 432000
     url: "https://placeholder.invalid/sub"
     path: ./proxy_provider/flowercloud.yaml
-    proxy: DIRECT
+    #proxy: DIRECT
     exclude-filter: *ProviderExclude
     override:
       additional-prefix: '花云 | '
@@ -52,7 +52,7 @@ proxy-providers:
     interval: 432000
     url: "https://placeholder.invalid/sub"
     path: ./proxy_provider/flowercloud-trojan.yaml
-    proxy: DIRECT
+    #proxy: DIRECT
     exclude-filter: *ProviderExclude
     override:
       additional-prefix: '花云-Trojan | '
