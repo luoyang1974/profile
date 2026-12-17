@@ -181,6 +181,9 @@ dns:
       # LinkCube 入口域名
       - "+.linkcube-cloud.dev"
 
+      # mesl 订阅域名
+      - "+.em.mesl.cloud"
+      
     default-nameserver:
       - 223.5.5.5
       - 223.6.6.6
@@ -863,7 +866,7 @@ rules:
   - DOMAIN,applications.temporary-subscription.work,DIRECT
   - DOMAIN,rama991.siamparagon.org,DIRECT
   - DOMAIN,link01.nobodys.uk,DIRECT
-  - DOMAIN,em.mesl.cloud,DIRECT
+  - DOMAIN-SUFFIX,em.mesl.cloud,DIRECT
   #- DOMAIN,api.linkcube.dev,DIRECT
 
   - DOMAIN,linkcube.org,🇺🇸 美国家宽
