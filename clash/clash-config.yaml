@@ -90,16 +90,13 @@ proxy-providers:
         - pattern: 'sixtynet-us-luoyang1974'
           target: '美国-拼车家宽'
 
-  美国前置DMIT:
+  美国拼车DMIT:
     type: http
     interval: 86400
     url: "https://placeholder.invalid/sub"
     path: ./proxy_provider/dmit.yaml
     override:
-      additional-prefix: '美国前置DMIT | '
-      #proxy-name:
-      #  - pattern: 'sixtynet-us-luoyang1974'
-      #    target: '美国-拼车家宽'
+      additional-prefix: '美国拼车DMIT | '
 
   BigME:
     type: http
